@@ -11,7 +11,7 @@ function App() {
     <div className="container">
       <div className="header">
         <h1>Employee Management</h1>
-        <p style={{ fontSize: '1.25rem', color: '#6b7280', maxWidth: '500px', margin: '0 auto' }}>
+        <p style={{ fontSize: '1.25rem', color: '#e1e6f0ff', maxWidth: '500px', margin: '0 auto' }}>
           Manage your team efficiently with full CRUD operations
         </p>
       </div>
