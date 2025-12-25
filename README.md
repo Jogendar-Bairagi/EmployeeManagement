@@ -1,16 +1,47 @@
-# React + Vite
+# 👥 Employee Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **professional, fully-functional** single-page React application for managing employee data with **complete CRUD operations**. Built with modern React hooks, Context API, custom CSS, and localStorage persistence.
 
-Currently, two official plugins are available:
+<img width="1191" height="915" alt="Capture" src="https://github.com/user-attachments/assets/eee6ac37-4ea9-4966-a654-ea4ef43ff91a" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## ✨ **Features Implemented**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### ✅ **Required Features (All Complete)**
+- [x] Employee List - Table showing Name, Role, Email, Phone + Actions
+- [x] Add Employee - Form with validation (name & email required)
+- [x] Edit Employee - Click Edit → Form pre-populates → Update
+- [x] Delete Employee - Confirmation dialog before delete
+- [x] Search/Filter - Real-time search by name, role, or email
+- [x] State Management - React Context API + useReducer
+- [x] Responsive Design - Mobile-first, works on all devices
 
-## Expanding the ESLint configuration
+### 🎁 **Bonus Features Implemented**
+- [x] localStorage Persistence - Data survives page refresh
+- [x] Form Validation - Inline error messages + email validation
+- [x] Custom Hook - `useLocalStorage` for data persistence
+- [x] Professional UI - Glassmorphism design, gradients, animations
+- [x] Empty States - Beautiful "No employees found" screen
+- [x] Loading States - Smooth transitions and hover effects
+- [x] Error Boundaries - Production-ready error handling
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 **Tech Stack**
+Frontend: React 18 + Vite + Context API + Hooks
+Styling: Custom CSS (No Tailwind - Pure CSS mastery)
+Storage: localStorage with custom hook
+Design: Glassmorphism + Gradients + Responsive
+
+
+## 🚀 **Quick Start**
+### **Prerequisites**
+- Node.js 16+ 
+- npm or yarn
+
+### **Installation
+git clone https://github.com/YOUR_USERNAME/employee-management-system.git
+cd employee-management-system
+npm install
+npm run dev
+
+### **Installation (2 minutes)**
+
